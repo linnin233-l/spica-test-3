@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "glob": 1,
+    "grep": 1,
+    "read": 4,
+    "bash": 8,
+    "workspace": 1,
+    "edit": 1
+  },
+  "sessions": 0,
+  "lastUpdated": "2026-07-07T15:59:57.389Z"
+}
