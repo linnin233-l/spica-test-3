@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "grep": 3,
+    "glob": 1,
+    "workspace": 1,
+    "directory_list": 1,
+    "read": 4,
+    "bash": 7,
+    "test": 2,
+    "edit": 1
+  },
+  "sessions": 0,
+  "lastUpdated": "2026-07-07T16:01:22.900Z"
+}
